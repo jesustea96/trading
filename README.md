@@ -2,7 +2,7 @@
 
 Repo del curso. Jesús Flores, Ingeniería Financiera, ITESO.
 
-## Sesión 02 (Act 01)
+## Act 1 — Sesión 02
 
 Entregable: [`Lab01/S02/S02_activity.ipynb`](Lab01/S02/S02_activity.ipynb), ya ejecutado.
 
