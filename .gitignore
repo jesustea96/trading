@@ -9,6 +9,11 @@ venv/
 data/*
 !data/.gitkeep
 
+# Excepciones: datasets congelados que no se pueden volver a bajar
+# (Lab01: la ventana de 1 min de Yahoo expira; Lab02: el csv solo vive en Canvas)
+!Lab01/data/*.csv
+!Lab02/data/*.csv
+
 # Env / secrets
 .env
 
